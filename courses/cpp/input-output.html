@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Input / Output – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../cpp/">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../cpp/">C++</a> / <span>Input / Output</span>
+      </nav>
+      <h1 class="topic-title">Input / Output</h1>
+      <p class="topic-desc">Use cin to read and cout to print. استخدام cin للقراءة و cout للطباعة.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>cout and cin / الطباعة والقراءة</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p><code>cout</code> (with <code>&lt;&lt;</code>) sends output to the screen. <code>cin</code> (with <code>&gt;&gt;</code>) reads input from the user. You use them to make programs that interact with the user—for example, reading a number and printing a result.</p>
+            <p>You can chain multiple values with <code>cout &lt;&lt; a &lt;&lt; " " &lt;&lt; b;</code>. With <code>cin &gt;&gt; x;</code> the program waits for the user to type something and press Enter. Make sure to include <code>#include &lt;iostream&gt;</code> and <code>using namespace std;</code> at the top of your program.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p><code>cout</code> يرسل النص إلى الشاشة و<code>cin</code> يقرأ من المستخدم. نستخدمهما لبرامج تتفاعل مع المستخدم.</p>
+            <p>يمكنك ربط عدة قيم مع <code>cout &lt;&lt; a &lt;&lt; " " &lt;&lt; b;</code>. مع <code>cin &gt;&gt; x;</code> ينتظر البرنامج أن يكتب المستخدم شيئاً ويضغط Enter. تأكد من تضمين <code>#include &lt;iostream&gt;</code> و<code>using namespace std;</code> في أعلى البرنامج.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: Reading one number</h3>
+      <div class="code-block-wrap">
+        <pre><code>#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    cout &lt;&lt; "You entered: " &lt;&lt; n;
+    return 0;
+}</code></pre>
+      </div>
+
+      <h3>Example 2: Reading and doubling</h3>
+      <div class="code-block-wrap">
+        <pre><code>int x;
+cin &gt;&gt; x;
+cout &lt;&lt; x * 2;</code></pre>
+      </div>
+
+      <h3>Example 3: Reading two numbers</h3>
+      <div class="code-block-wrap">
+        <pre><code>int a, b;
+cin &gt;&gt; a &gt;&gt; b;
+cout &lt;&lt; a + b;</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="input-output">
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What does this code output if the user types 10? / ما المخرج إذا أدخل المستخدم 10؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int x;
+cin &gt;&gt; x;
+cout &lt;&lt; x * 2;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">x * 2</button></li>
+              <li><button type="button" class="quiz-option">20</button></li>
+              <li><button type="button" class="quiz-option">102</button></li>
+            </ul>
+            <p class="quiz-explanation">x becomes 10, so x * 2 is 20.</p>
+          </div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output if user types 5? / المخرج عند إدخال 5؟</p><div class="code-block-wrap quiz-code"><pre><code>int n; cin &gt;&gt; n; cout &lt;&lt; n + 1;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">6</button></li><li><button type="button" class="quiz-option">5</button></li><li><button type="button" class="quiz-option">51</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">5+1=6.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output if user types 8? / المخرج عند إدخال 8؟</p><div class="code-block-wrap quiz-code"><pre><code>int a; cin &gt;&gt; a; cout &lt;&lt; a / 2;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">4.0</button></li><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">82</button></li><li><button type="button" class="quiz-option">16</button></li></ul><p class="quiz-explanation">8/2=4 (integer).</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>cout &lt;&lt; 3 &lt;&lt; " " &lt;&lt; 4;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">3 4</button></li><li><button type="button" class="quiz-option">34</button></li><li><button type="button" class="quiz-option">7</button></li><li><button type="button" class="quiz-option">12</button></li></ul><p class="quiz-explanation">Prints 3, space, 4.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">If user types 6 and 7, output? / إذا أدخل 6 و 7؟</p><div class="code-block-wrap quiz-code"><pre><code>int a,b; cin &gt;&gt; a &gt;&gt; b; cout &lt;&lt; a + b;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">67</button></li><li><button type="button" class="quiz-option">13 0</button></li><li><button type="button" class="quiz-option">13</button></li><li><button type="button" class="quiz-option">6 7</button></li></ul><p class="quiz-explanation">6+7=13.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output if user types 9? / المخرج عند 9؟</p><div class="code-block-wrap quiz-code"><pre><code>int x; cin &gt;&gt; x; cout &lt;&lt; x * x;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">99</button></li><li><button type="button" class="quiz-option">81</button></li><li><button type="button" class="quiz-option">18</button></li><li><button type="button" class="quiz-option">9</button></li></ul><p class="quiz-explanation">9*9=81.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>cout &lt;&lt; 10;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">cout</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">(nothing)</button></li></ul><p class="quiz-explanation">Prints 10.</p></div>
+          <div class="quiz-question" data-correct="3"><p class="quiz-question-title">If user types 12, output? / عند إدخال 12؟</p><div class="code-block-wrap quiz-code"><pre><code>int n; cin &gt;&gt; n; cout &lt;&lt; n - 5;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">125</button></li><li><button type="button" class="quiz-option">17</button></li><li><button type="button" class="quiz-option">60</button></li><li><button type="button" class="quiz-option">7</button></li></ul><p class="quiz-explanation">12-5=7.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output if user types 0? / عند إدخال 0؟</p><div class="code-block-wrap quiz-code"><pre><code>int x; cin &gt;&gt; x; cout &lt;&lt; x + 10;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">010</button></li><li><button type="button" class="quiz-option">100</button></li></ul><p class="quiz-explanation">0+10=10.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">If user types 4 and 5, output? / عند إدخال 4 و 5؟</p><div class="code-block-wrap quiz-code"><pre><code>int p,q; cin &gt;&gt; p &gt;&gt; q; cout &lt;&lt; p * q;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">45</button></li><li><button type="button" class="quiz-option">20</button></li><li><button type="button" class="quiz-option">9</button></li><li><button type="button" class="quiz-option">4 5</button></li></ul><p class="quiz-explanation">4*5=20.</p></div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="20" data-correct-text="20 (10 * 2)">
+        <h3>🌍 Practical Challenge – Double the reading</h3>
+        <p class="challenge-desc">A sensor in the New Valley gives a reading. The code <code>cin &gt;&gt; x; cout &lt;&lt; x * 2;</code> reads the value and prints double. If the user types 10, what number is printed? Type that number.</p>
+        <p class="challenge-hint">Hint: 10 * 2 = ?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="variables.html">← Variables</a>
+        <a href="conditions.html">Conditions →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'input-output');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

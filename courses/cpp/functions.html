@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Functions – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="./index.html">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="./index.html">C++</a> / <span>Functions</span>
+      </nav>
+      <h1 class="topic-title">Functions</h1>
+      <p class="topic-desc">Return type, parameters, and calling functions. الدوال والمعاملات في سي بلس بلس.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>Defining functions / تعريف الدوال</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A function has a return type (e.g. <code>int</code>), a name, and parameters in parentheses. Use <code>return</code> to send a value back. Functions let you reuse logic and keep code organized.</p>
+            <p>Example: <code>int add(int a, int b) { return a + b; }</code> defines a function that takes two integers and returns their sum. You can call it from <code>main()</code> or from another function. If the function returns nothing, use <code>void</code> as the return type.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>الدالة لها نوع إرجاع واسم ومعاملات. نستخدم <code>return</code> لإرجاع قيمة. الدوال تساعد في إعادة استخدام المنطق.</p>
+            <p>مثال: <code>int add(int a, int b) { return a + b; }</code> تعرّف دالة تأخذ عددين صحيحين وترجع مجموعهما. يمكنك استدعاءها من <code>main()</code> أو من دالة أخرى. إن لم تُرجع الدالة شيئاً استخدم <code>void</code> كنوع الإرجاع.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: add function</h3>
+      <div class="code-block-wrap">
+        <pre><code>int add(int a, int b) {
+    return a + b;
+}
+cout &lt;&lt; add(3, 5);  // 8</code></pre>
+      </div>
+
+      <h3>Example 2: doubleVal</h3>
+      <div class="code-block-wrap">
+        <pre><code>int doubleVal(int x) { return x * 2; }
+cout &lt;&lt; doubleVal(6);</code></pre>
+      </div>
+
+      <h3>Example 3: energy(watts, hours)</h3>
+      <div class="code-block-wrap">
+        <pre><code>int energy(int w, int h) { return w * h; }
+cout &lt;&lt; energy(100, 4);</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="functions">
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int doubleVal(int x) { return x * 2; } cout &lt;&lt; doubleVal(6);</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">66</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">x * 2</button></li>
+            </ul>
+            <p class="quiz-explanation">doubleVal(6) returns 12.</p>
+          </div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int add(int a,int b){ return a+b; } cout&lt;&lt;add(3,5);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">8</button></li><li><button type="button" class="quiz-option">35</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">5</button></li></ul><p class="quiz-explanation">3+5=8.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int sq(int n){ return n*n; } cout&lt;&lt;sq(4);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">8</button></li><li><button type="button" class="quiz-option">16</button></li><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">2</button></li></ul><p class="quiz-explanation">4*4=16.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>void say(){ cout&lt;&lt;"Hi"; } say();</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">Hi</button></li><li><button type="button" class="quiz-option">void</button></li><li><button type="button" class="quiz-option">Nothing</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">void function can print.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int max(int a,int b){ return a&gt;b?a:b; } cout&lt;&lt;max(7,3);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">7</button></li><li><button type="button" class="quiz-option">1</button></li></ul><p class="quiz-explanation">7&gt;3 so 7.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int f(int x){ return x+1; } cout&lt;&lt;f(f(2));</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">5</button></li></ul><p class="quiz-explanation">f(2)=3, f(3)=4.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int zero(){ return 0; } cout&lt;&lt;zero();</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">zero</button></li><li><button type="button" class="quiz-option">Nothing</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">Function returns 0.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int mul(int a,int b){ return a*b; } cout&lt;&lt;mul(4,5);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">9</button></li><li><button type="button" class="quiz-option">45</button></li><li><button type="button" class="quiz-option">20</button></li><li><button type="button" class="quiz-option">1</button></li></ul><p class="quiz-explanation">4*5=20.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int sub(int x,int y){ return x-y; } cout&lt;&lt;sub(10,4);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">14</button></li><li><button type="button" class="quiz-option">6</button></li><li><button type="button" class="quiz-option">40</button></li><li><button type="button" class="quiz-option">-6</button></li></ul><p class="quiz-explanation">10-4=6.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int triple(int n){ return n*3; } cout&lt;&lt;triple(3);</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">9</button></li><li><button type="button" class="quiz-option">33</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">6</button></li></ul><p class="quiz-explanation">3*3=9.</p></div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="400" data-correct-text="400 (100 * 4)">
+        <h3>🌍 Practical Challenge – Solar energy function</h3>
+        <p class="challenge-desc">If <code>energy(100, 4)</code> returns 100 * 4, what number does <code>cout &lt;&lt; energy(100, 4);</code> print? Type that number.</p>
+        <p class="challenge-hint">Hint: 100 * 4 = ?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="loops.html">← Loops</a>
+        <a href="arrays.html">Arrays →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="/js/progress.js"></script>
+  <script src="/js/codeblock.js"></script>
+  <script src="/js/quiz.js"></script>
+  <script src="/js/challenge.js"></script>
+  <script src="/js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'functions');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

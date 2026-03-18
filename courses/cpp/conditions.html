@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Conditions – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../cpp/">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../cpp/">C++</a> / <span>Conditions</span>
+      </nav>
+      <h1 class="topic-title">Conditions</h1>
+      <p class="topic-desc">if, else, and comparison operators. الشروط والمقارنات في سي بلس بلس.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>if and else / إذا و وإلا</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>Use <code>if (condition)</code> to run code when the condition is true. Use <code>else</code> for when it is false. The condition goes in parentheses; the code blocks go in curly braces <code>{ }</code>.</p>
+            <p>You can use <code>else if (condition)</code> to check another condition. Comparisons use <code>==</code> for equal, <code>!=</code> for not equal, <code>&lt;</code> <code>&gt;</code> <code>&lt;=</code> <code>&gt;=</code> for less than, greater than, and so on. The modulo operator <code>%</code> gives the remainder (e.g. <code>7 % 2</code> is 1).</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>استخدم <code>if (شرط)</code> لتنفيذ كود عندما يكون الشرط صحيحاً و<code>else</code> عندما يكون خاطئاً. الكود يوضع داخل <code>{ }</code>.</p>
+            <p>يمكنك استخدام <code>else if (شرط)</code> لفحص شرط آخر. المقارنات: <code>==</code> للتساوي و<code>!=</code> لعدم التساوي و<code>&lt;</code> <code>&gt;</code> <code>&lt;=</code> <code>&gt;=</code>. عامل الباقي <code>%</code> يعطي الباقي (مثلاً <code>7 % 2</code> يساوي 1).</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: if and else</h3>
+      <div class="code-block-wrap">
+        <pre><code>int n = 10;
+if (n > 5) {
+    cout &lt;&lt; "Big";
+} else {
+    cout &lt;&lt; "Small";
+}</code></pre>
+      </div>
+
+      <h3>Example 2: Even or odd</h3>
+      <div class="code-block-wrap">
+        <pre><code>int x = 7;
+if (x % 2 == 0)
+    cout &lt;&lt; "Even";
+else
+    cout &lt;&lt; "Odd";</code></pre>
+      </div>
+
+      <h3>Example 3: Temperature check</h3>
+      <div class="code-block-wrap">
+        <pre><code>int temp = 35;
+if (temp > 40) cout &lt;&lt; "Very hot";
+else if (temp > 30) cout &lt;&lt; "Hot";
+else cout &lt;&lt; "OK";</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="conditions">
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int x = 7;
+if (x % 2 == 0) cout &lt;&lt; "Even";
+else cout &lt;&lt; "Odd";</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Odd</button></li>
+              <li><button type="button" class="quiz-option">Even</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+            </ul>
+            <p class="quiz-explanation">7 % 2 is 1, so "Odd".</p>
+          </div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int n=10; if(n&gt;5) cout&lt;&lt;"Big"; else cout&lt;&lt;"Small";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">Big</button></li><li><button type="button" class="quiz-option">Small</button></li><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">10&gt;5 is true.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int x=4; if(x%2==0) cout&lt;&lt;"E"; else cout&lt;&lt;"O";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">O</button></li><li><button type="button" class="quiz-option">E</button></li><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">4%2=0, so E.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int t=35; if(t&gt;40) cout&lt;&lt;"A"; else if(t&gt;30) cout&lt;&lt;"B"; else cout&lt;&lt;"C";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">A</button></li><li><button type="button" class="quiz-option">C</button></li><li><button type="button" class="quiz-option">B</button></li><li><button type="button" class="quiz-option">35</button></li></ul><p class="quiz-explanation">35&gt;30 so B.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int a=3,b=5; if(a&lt;b) cout&lt;&lt;"Less"; else cout&lt;&lt;"More";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">More</button></li><li><button type="button" class="quiz-option">Less</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">5</button></li></ul><p class="quiz-explanation">3&lt;5 is true.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int n=6; if(n%2==0) cout&lt;&lt;"Even"; else cout&lt;&lt;"Odd";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">Even</button></li><li><button type="button" class="quiz-option">Odd</button></li><li><button type="button" class="quiz-option">6</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">6%2=0.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int x=0; if(x) cout&lt;&lt;"Y"; else cout&lt;&lt;"N";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">Y</button></li><li><button type="button" class="quiz-option">N</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">0 is false in C++.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int age=18; if(age&gt;=18) cout&lt;&lt;"A"; else cout&lt;&lt;"M";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">A</button></li><li><button type="button" class="quiz-option">M</button></li><li><button type="button" class="quiz-option">18</button></li><li><button type="button" class="quiz-option">1</button></li></ul><p class="quiz-explanation">18&gt;=18 is true.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int s=85; if(s&gt;=90) cout&lt;&lt;"A"; else if(s&gt;=80) cout&lt;&lt;"B"; else cout&lt;&lt;"C";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">A</button></li><li><button type="button" class="quiz-option">C</button></li><li><button type="button" class="quiz-option">B</button></li><li><button type="button" class="quiz-option">85</button></li></ul><p class="quiz-explanation">85&gt;=80 so B.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int x=10; if(x==10) cout&lt;&lt;"Ten"; else cout&lt;&lt;"Other";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">Other</button></li><li><button type="button" class="quiz-option">Ten</button></li><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">1</button></li></ul><p class="quiz-explanation">x==10 is true.</p></div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="Hot" data-correct-text="Hot (35 > 30)">
+        <h3>🌍 Practical Challenge – New Valley temperature</h3>
+        <p class="challenge-desc">For temp = 35, the code checks: if (temp > 40) "Very hot"; else if (temp > 30) "Hot"; else "OK". What word is printed? Type that one word.</p>
+        <p class="challenge-hint">Hint: 35 is not greater than 40, but it is greater than 30.</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the word" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="input-output.html">← Input / Output</a>
+        <a href="loops.html">Loops →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'conditions');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

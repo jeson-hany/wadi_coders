@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Loops – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../cpp/">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../cpp/">C++</a> / <span>Loops</span>
+      </nav>
+      <h1 class="topic-title">Loops</h1>
+      <p class="topic-desc">for and while loops in C++. حلقات for و while.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>for and while / الحلقات</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A <code>for</code> loop has three parts: start (e.g. <code>int i = 0</code>), condition (e.g. <code>i &lt; 3</code>), and step (e.g. <code>i++</code>). A <code>while</code> loop repeats while a condition is true. Use loops to repeat the same action many times.</p>
+            <p>The <code>i++</code> means "add 1 to i". You can use <code>+=</code> to add to a variable: <code>s += i;</code> is the same as <code>s = s + i;</code>. Loops are useful for summing numbers, printing a sequence, or processing each element in an array.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>حلقة <code>for</code> تحتوي على البداية والشرط والخطوة. حلقة <code>while</code> تكرر ما دام الشرط صحيحاً. نستخدم الحلقات لتكرار نفس العملية.</p>
+            <p><code>i++</code> تعني "أضف 1 إلى i". يمكنك استخدام <code>+=</code> للإضافة إلى متغير: <code>s += i;</code> مثل <code>s = s + i;</code>. الحلقات مفيدة لجمع الأرقام أو طباعة متتابعة أو معالجة كل عنصر في مصفوفة.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: for loop</h3>
+      <div class="code-block-wrap">
+        <pre><code>for (int i = 0; i &lt; 3; i++) {
+    cout &lt;&lt; i &lt;&lt; " ";
+}</code></pre>
+      </div>
+
+      <h3>Example 2: Sum with for</h3>
+      <div class="code-block-wrap">
+        <pre><code>int s = 0;
+for (int i = 1; i &lt;= 4; i++)
+    s += i;
+cout &lt;&lt; s;</code></pre>
+      </div>
+
+      <h3>Example 3: while loop</h3>
+      <div class="code-block-wrap">
+        <pre><code>int count = 0;
+while (count &lt; 2) {
+    cout &lt;&lt; count &lt;&lt; " ";
+    count++;
+}</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="loops">
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int s = 0; for (int i = 1; i &lt;= 4; i++) s += i; cout &lt;&lt; s;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">1234</button></li>
+              <li><button type="button" class="quiz-option">24</button></li>
+            </ul>
+            <p class="quiz-explanation">s = 1+2+3+4 = 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>for(int i=0;i&lt;3;i++) cout&lt;&lt;i;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">012</button></li><li><button type="button" class="quiz-option">123</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">i=0,1,2 printed.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int x=0; while(x&lt;3){ cout&lt;&lt;x; x++; }</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">012</button></li><li><button type="button" class="quiz-option">012</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">0123</button></li></ul><p class="quiz-explanation">x 0,1,2 then stops.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int p=1; for(int i=1;i&lt;=4;i++) p*=i; cout&lt;&lt;p;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">24</button></li><li><button type="button" class="quiz-option">1</button></li></ul><p class="quiz-explanation">4! = 24.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>for(int i=5;i&gt;0;i--) cout&lt;&lt;i;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">54321</button></li><li><button type="button" class="quiz-option">12345</button></li><li><button type="button" class="quiz-option">5</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">Countdown 5 to 1.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int n=0; do{ n++; }while(n&lt;2); cout&lt;&lt;n;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">3</button></li></ul><p class="quiz-explanation">n becomes 1 then 2, loop ends.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>for(int j=0;j&lt;2;j++) cout&lt;&lt;"X";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">XX</button></li><li><button type="button" class="quiz-option">X</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">XX X</button></li></ul><p class="quiz-explanation">Two iterations.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int sum=0; for(int i=2;i&lt;=6;i+=2) sum+=i; cout&lt;&lt;sum;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">6</button></li><li><button type="button" class="quiz-option">8</button></li><li><button type="button" class="quiz-option">12</button></li><li><button type="button" class="quiz-option">2</button></li></ul><p class="quiz-explanation">2+4+6=12.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int c=0; while(c&lt;1) c++; cout&lt;&lt;c;</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">Infinite</button></li></ul><p class="quiz-explanation">One iteration then c=1.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>for(int k=1;k&lt;=3;k++) cout&lt;&lt;k&lt;&lt;" "; cout&lt;&lt;"End";</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">1 2 3 End</button></li><li><button type="button" class="quiz-option">End</button></li><li><button type="button" class="quiz-option">123 End</button></li><li><button type="button" class="quiz-option">3 End</button></li></ul><p class="quiz-explanation">Loop then End.</p></div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="9" data-correct-text="9 (2+3+4)">
+        <h3>🌍 Practical Challenge – Sum of daily hours</h3>
+        <p class="challenge-desc">Sunlight hours for 3 days are 2, 3, 4. In C++ you could sum them with a loop: start s=0, then add 2, 3, 4. What is 2 + 3 + 4? Type that number.</p>
+        <p class="challenge-hint">Hint: Add the three numbers.</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the total" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="conditions.html">← Conditions</a>
+        <a href="functions.html">Functions →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'loops');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

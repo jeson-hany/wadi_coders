@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <meta name="description" content="Wadi Coders – Learn Python and C++. Works offline. For students 9–18." />
+  <title>Wadi Coders – مبرمجين الوادي</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">
+    <span>📡 Offline Mode – You can still learn.</span>
+  </div>
+git add
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="logo">
+        <span class="logo-icon">🌟</span>
+        <span class="logo-text">Wadi Coders</span>
+        <span class="logo-ar">مبرمجين الوادي</span>
+      </a>
+      <nav class="nav-main" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <button type="button" id="install-btn" class="btn btn-install" aria-label="Install app">
+          Install App
+        </button>
+      </nav>
+      <button type="button" class="nav-toggle" aria-label="Open menu" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">
+          <span class="gradient-text">Learn to Code</span>
+          <span class="hero-sub">Offline & Online</span>
+        </h1>
+        <p class="hero-desc">
+          A smart educational platform for students 9–18.Python and C++.
+          Works in areas with weak internet — learn anytime, anywhere.
+        </p>
+        <div class="hero-cta">
+          <a href="#courses" class="btn btn-primary">Start Learning</a>
+          <a href="#about" class="btn btn-secondary">How It Works</a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section id="courses" class="section courses-section">
+      <div class="container">
+        <h2 class="section-title">Courses</h2>
+        <p class="section-desc">Choose a course and start your coding journey.</p>
+        <div class="courses-grid" id="courses-grid">
+          <!-- app.js هنستخدم courses.json -->
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title">Why Wadi Coders?</h2>
+        <ul class="features-list">
+          <li class="feature-card">
+            <span class="feature-icon">📶</span>
+            <h3>Works Offline & Online</h3>
+            <p>Learn even when the internet is weak or unavailable.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon">🎯</span>
+            <h3>Output-Based Quizzes</h3>
+            <p>Test what the code prints — real understanding, not memorization.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon">🌍</span>
+            <h3>Real-World Challenges</h3>
+            <p>Community-focused projects (e.g. solar energy, local problems).</p>
+          </li>
+        
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">🌟 Wadi Coders – مبرمجين الوادي. For students 9–18. Built for offline-first learning.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+
+  <script src="js/progress.js"></script>
+  <script src="js/codeblock.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

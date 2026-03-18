@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Functions – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Functions</span>
+      </nav>
+      <h1 class="topic-title">Functions</h1>
+      <p class="topic-desc">Reusable blocks of code with def and return. دوال قابلة لإعادة الاستخدام.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>What is a function? / ما هي الدالة؟</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A function is a named block of code that you can call again and again. Use <code>def</code> to define it and <code>return</code> to send a value back. Functions help you avoid repeating the same code and make programs easier to understand.</p>
+            <p>You can pass data into a function using parameters (inside the parentheses). The function can then use those values and return a result. For example, <code>def add(a, b): return a + b</code> defines a function that takes two numbers and returns their sum. Calling <code>add(3, 5)</code> gives 8.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>الدالة هي كتلة كود لها اسم يمكن استدعاؤها أكثر من مرة. نستخدم <code>def</code> للتعريف و<code>return</code> لإرجاع قيمة. الدوال تقلل التكرار وتوضح البرنامج.</p>
+            <p>يمكنك إدخال بيانات للدالة عبر المعاملات (داخل القوسين). الدالة تستخدم تلك القيم وترجع نتيجة. مثلاً <code>def add(a, b): return a + b</code> تعرّف دالة تأخذ عددين وترجع مجموعهما. استدعاء <code>add(3, 5)</code> يعطي 8.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: Simple function with return</h3>
+      <div class="code-block-wrap">
+        <pre><code>def greet(name):
+    return "Hello, " + name
+
+print(greet("Wadi"))</code></pre>
+      </div>
+
+      <h3>Example 2: Function with numbers</h3>
+      <div class="code-block-wrap">
+        <pre><code>def double(n):
+    return n * 2
+print(double(5))</code></pre>
+      </div>
+
+      <h3>Example 3: Multiple parameters</h3>
+      <div class="code-block-wrap">
+        <pre><code>def add(a, b):
+    return a + b
+print(add(3, 7))</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="functions">
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def double(n):
+    return n * 2
+print(double(5))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">55</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">n * 2</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">double(5) returns 5 * 2 = 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def f():
+    return 3
+print(f())</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">f()</button></li>
+              <li><button type="button" class="quiz-option">None</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">f() returns 3, so print(3) outputs 3.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def mul(a, b):
+    return a * b
+print(mul(2, 5))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">25</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+              <li><button type="button" class="quiz-option">2 5</button></li>
+            </ul>
+            <p class="quiz-explanation">mul(2, 5) returns 2*5 = 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def greet():
+    return "Hi"
+print(greet())</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Hi</button></li>
+              <li><button type="button" class="quiz-option">greet()</button></li>
+              <li><button type="button" class="quiz-option">None</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">greet() returns "Hi", so print outputs Hi.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def add(a, b):
+    return a + b
+print(add(1, 2))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">ab</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">1 2</button></li>
+            </ul>
+            <p class="quiz-explanation">add(1, 2) returns 3.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def sq(x):
+    return x * x
+print(sq(4))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">44</button></li>
+              <li><button type="button" class="quiz-option">16</button></li>
+              <li><button type="button" class="quiz-option">8</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+            </ul>
+            <p class="quiz-explanation">sq(4) returns 4*4 = 16.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def get():
+    return 7
+print(get())</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">7</button></li>
+              <li><button type="button" class="quiz-option">get()</button></li>
+              <li><button type="button" class="quiz-option">None</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">get() returns 7.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def sub(a, b):
+    return a - b
+print(sub(10, 4))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">104</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">14</button></li>
+              <li><button type="button" class="quiz-option">40</button></li>
+            </ul>
+            <p class="quiz-explanation">sub(10, 4) returns 10-4 = 6.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def div(a, b):
+    return a // b
+print(div(9, 2))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4.5</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">11</button></li>
+            </ul>
+            <p class="quiz-explanation">9 // 2 is integer division: 4.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def double(n):
+    return n * 2
+print(double(7))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">77</button></li>
+              <li><button type="button" class="quiz-option">14</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+            </ul>
+            <p class="quiz-explanation">double(7) returns 7*2 = 14.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="300" data-correct-text="300 (100 * 3 hours)">
+        <h3>🌍 Practical Challenge – Solar panel energy function</h3>
+        <p class="challenge-desc">Write a function <code>energy(watts, hours)</code> that returns watts * hours. In the New Valley, one panel gives 100 watts per hour. How much energy (number) does <code>print(energy(100, 3))</code> output? Type that number.</p>
+        <p class="challenge-hint">Hint: energy(100, 3) should return 100 * 3. What number is that?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="loops.html">← Loops</a>
+        <a href="lists.html">Lists & Dictionaries →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'functions');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

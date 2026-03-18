@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Variables & Data Types – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Variables & Data Types</span>
+      </nav>
+      <h1 class="topic-title">Variables & Data Types</h1>
+      <p class="topic-desc">Store data in names and use different types: numbers and strings. تخزين البيانات في أسماء واستخدام الأرقام والنصوص.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill" style="width:0%"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>What is a variable? / ما هي المتغير؟</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A variable is a name that holds a value. In Python you assign with <code>=</code>. You can use variables to store numbers, text (strings), and more. This makes your program easy to read and change.</p>
+            <p>Choosing clear names helps others (and yourself later) understand what the value means. For example, <code>age</code> is better than <code>x</code> when storing someone's age. Python does not require you to declare the type in advance—it figures it out from the value you assign.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>المتغير اسم يخزن قيمة. في بايثون نستخدم <code>=</code> للتعيين. يمكنك تخزين أرقام أو نصوص (سلاسل) وأكثر. هذا يجعل البرنامج سهل القراءة والتعديل.</p>
+            <p>اختيار أسماء واضحة يساعد الآخرين (ونفسك لاحقاً) على فهم معنى القيمة. مثلاً <code>age</code> أفضل من <code>x</code> عند تخزين العمر. بايثون لا يطلب منك تعريف النوع مسبقاً—يستنتجه من القيمة التي تعينها.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: Storing your name and age</h3>
+      <div class="code-block-wrap">
+        <pre><code>name = "Wadi Coders"
+age = 14
+print(name)
+print(age)</code></pre>
+      </div>
+
+      <h3>Example 2: Numbers and basic math</h3>
+      <div class="code-block-wrap">
+        <pre><code>hours = 5
+power_per_hour = 100
+total_energy = hours * power_per_hour
+print("Total:", total_energy)</code></pre>
+      </div>
+
+      <h3>Example 3: Different data types</h3>
+      <div class="code-block-wrap">
+        <pre><code>city = "Kharga"
+temperature = 38
+is_sunny = True
+print(city, temperature, is_sunny)</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="variables">
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 5
+y = 3
+print(x + y)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">53</button></li>
+              <li><button type="button" class="quiz-option">8</button></li>
+              <li><button type="button" class="quiz-option">5 3</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">x + y is 5 + 3 = 8. print() outputs the number 8.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a = 10
+b = 2
+print(a * b)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">102</button></li>
+              <li><button type="button" class="quiz-option">20</button></li>
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+            </ul>
+            <p class="quiz-explanation">a * b is 10 * 2 = 20.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>name = "Ali"
+print(name)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Ali</button></li>
+              <li><button type="button" class="quiz-option">name</button></li>
+              <li><button type="button" class="quiz-option">"Ali"</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">print(name) outputs the value of name, which is the string Ali.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 7
+print(x % 2)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+            </ul>
+            <p class="quiz-explanation">% is the remainder. 7 divided by 2 leaves remainder 1.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a = 4
+b = 5
+print(a + b * 2)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">18</button></li>
+              <li><button type="button" class="quiz-option">14</button></li>
+              <li><button type="button" class="quiz-option">13</button></li>
+              <li><button type="button" class="quiz-option">45</button></li>
+            </ul>
+            <p class="quiz-explanation">* before +. So b*2=10, then a+10=14.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>s = "Hi"
+print(s * 2)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Hi 2</button></li>
+              <li><button type="button" class="quiz-option">HiHi</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">In Python, string * number repeats the string. "Hi" * 2 is "HiHi".</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 9
+y = 2
+print(x // y)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4.5</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+            </ul>
+            <p class="quiz-explanation">// is integer division. 9 // 2 = 4 (no decimal).</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a = 1
+b = 2
+c = 3
+print(a + b + c)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">123</button></li>
+              <li><button type="button" class="quiz-option">6 0</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">1 2 3</button></li>
+            </ul>
+            <p class="quiz-explanation">1 + 2 + 3 = 6. print outputs 6.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 0
+x += 5
+print(x)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">05</button></li>
+              <li><button type="button" class="quiz-option">x</button></li>
+            </ul>
+            <p class="quiz-explanation">x += 5 means x = x + 5. So x becomes 5.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a = 6
+b = 3
+print(a - b)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">63</button></li>
+              <li><button type="button" class="quiz-option">-3</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+            </ul>
+            <p class="quiz-explanation">6 - 3 = 3.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="500" data-correct-text="500 (from 5 * 100)">
+        <h3>🌍 Practical Challenge – New Valley</h3>
+        <p class="challenge-desc">A single solar panel in the New Valley produces 100 watts per hour of sunlight. If the sun shines for 5 hours, how much energy (in watts) is produced? Store the result in a variable and print it. Type the number your program would print.</p>
+        <p class="challenge-hint">Hint: Use a variable for hours (5), a variable for power per hour (100), and multiply them. The answer is the number you would see when you print the result.</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number (e.g. 500)" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="../python/">← Python index</a>
+        <a href="conditions.html">Conditions →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'variables');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

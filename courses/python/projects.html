@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Mini Projects – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Mini Projects</span>
+      </nav>
+      <h1 class="topic-title">Mini Projects</h1>
+      <p class="topic-desc">Combine variables, conditions, loops, and functions in real-world programs. دمج كل ما تعلمته في مشاريع صغيرة.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>Putting it together / جمع كل شيء</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>Mini projects combine variables, conditions, loops, and functions. You can build a simple calculator, a program that works with solar readings, or a small tool for your community. Start small and add features step by step.</p>
+            <p>Use <code>input()</code> to read from the user (it returns a string, so use <code>int()</code> for numbers). Combine everything you learned: store values in variables, make decisions with <code>if</code>, repeat with <code>for</code> or <code>while</code>, and organize logic into functions. Real-world problems in the New Valley—like tracking solar energy or simple agriculture data—can be solved with these building blocks.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>المشاريع الصغيرة تجمع المتغيرات والشروط والحلقات والدوال. يمكنك بناء آلة حاسبة بسيطة أو برنامج لقراءات الطاقة الشمسية. ابدأ صغيراً ثم أضف المزيد.</p>
+            <p>استخدم <code>input()</code> للقراءة من المستخدم (تُرجع نصاً، لذا استخدم <code>int()</code> للأرقام). اجمع كل ما تعلمته: تخزين القيم في متغيرات، اتخاذ القرارات بـ <code>if</code>، التكرار بـ <code>for</code> أو <code>while</code>، وتنظيم المنطق في دوال. مسائل واقعية في الوادي الجديد—مثل تتبع الطاقة الشمسية أو بيانات زراعية بسيطة—يمكن حلها بهذه اللبنات.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: Simple calculator</h3>
+      <div class="code-block-wrap">
+        <pre><code>a = int(input("First number: "))
+b = int(input("Second number: "))
+print("Sum:", a + b)</code></pre>
+      </div>
+
+      <h3>Example 2: Function and print</h3>
+      <div class="code-block-wrap">
+        <pre><code>def area(w, h):
+    return w * h
+print(area(4, 5))</code></pre>
+      </div>
+
+      <h3>Example 3: Loop over a list</h3>
+      <div class="code-block-wrap">
+        <pre><code>hours_per_day = [6, 7, 5]
+total = 0
+for h in hours_per_day:
+    total = total + h
+print("Total hours:", total)</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="projects">
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def area(w, h):
+    return w * h
+print(area(4, 5))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">45</button></li>
+              <li><button type="button" class="quiz-option">20</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">area(4, 5) returns 20.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>total = 0
+for h in [6, 7, 5]:
+    total += h
+print(total)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">675</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">18</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">6+7+5 = 18.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def add(a, b):
+    return a + b
+print(add(10, 20))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">30</button></li>
+              <li><button type="button" class="quiz-option">1020</button></li>
+              <li><button type="button" class="quiz-option">10 20</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+            </ul>
+            <p class="quiz-explanation">add(10, 20) returns 30.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 3
+y = 4
+print(x * y)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">34</button></li>
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+              <li><button type="button" class="quiz-option">3 4</button></li>
+            </ul>
+            <p class="quiz-explanation">3 * 4 = 12.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def energy(w, h):
+    return w * h
+print(energy(100, 3))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">1003</button></li>
+              <li><button type="button" class="quiz-option">103</button></li>
+              <li><button type="button" class="quiz-option">300</button></li>
+              <li><button type="button" class="quiz-option">97</button></li>
+            </ul>
+            <p class="quiz-explanation">100 * 3 = 300.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>nums = [1, 2, 3]
+s = 0
+for n in nums:
+    s += n
+print(s)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">123</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">1+2+3 = 6.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>if 5 > 3:
+    print("OK")
+else:
+    print("No")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">No</button></li>
+              <li><button type="button" class="quiz-option">OK</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">True</button></li>
+            </ul>
+            <p class="quiz-explanation">5 > 3 is True, so "OK".</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>def triple(x):
+    return x * 3
+print(triple(4))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">444</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+            </ul>
+            <p class="quiz-explanation">4 * 3 = 12.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>readings = [50, 60, 70]
+print(readings[2])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">50</button></li>
+              <li><button type="button" class="quiz-option">60</button></li>
+              <li><button type="button" class="quiz-option">70</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+            </ul>
+            <p class="quiz-explanation">Index 2 is the third element: 70.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a, b = 7, 2
+print(a // b)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">3.5</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+            </ul>
+            <p class="quiz-explanation">7 // 2 is integer division: 3.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="18" data-correct-text="18 (6+7+5 total hours)">
+        <h3>🌍 Practical Challenge – Solar hours in a week</h3>
+        <p class="challenge-desc">In the New Valley, sunlight hours for 3 days are stored in a list: <code>hours_per_day = [6, 7, 5]</code>. Write a loop that adds these and prints the total. What number does your program print? Type that number.</p>
+        <p class="challenge-hint">Hint: Start total at 0, then for each value in the list add it to total. 6 + 7 + 5 = ?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the total" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="lists.html">← Lists & Dictionaries</a>
+        <a href="../python/">Python index →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'projects');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

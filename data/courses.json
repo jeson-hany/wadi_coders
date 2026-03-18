@@ -1,0 +1,32 @@
+{
+  "python": {
+    "id": "python",
+    "title": "Python Programming",
+    "titleAr": "برمجة بايثون",
+    "icon": "🐍",
+    "description": "Learn Python from zero. Variables, conditions, loops, functions, and real projects.",
+    "topics": [
+      { "id": "variables", "title": "Variables & Data Types", "file": "variables.html" },
+      { "id": "conditions", "title": "Conditions", "file": "conditions.html" },
+      { "id": "loops", "title": "Loops", "file": "loops.html" },
+      { "id": "functions", "title": "Functions", "file": "functions.html" },
+      { "id": "lists", "title": "Lists & Dictionaries", "file": "lists.html" },
+      { "id": "projects", "title": "Mini Projects", "file": "projects.html" }
+    ]
+  },
+  "cpp": {
+    "id": "cpp",
+    "title": "C++ Programming",
+    "titleAr": "برمجة سي بلس بلس",
+    "icon": "💻",
+    "description": "C++ fundamentals: variables, I/O, conditions, loops, functions and arrays.",
+    "topics": [
+      { "id": "variables", "title": "Variables & Data Types", "file": "variables.html" },
+      { "id": "input-output", "title": "Input / Output", "file": "input-output.html" },
+      { "id": "conditions", "title": "Conditions", "file": "conditions.html" },
+      { "id": "loops", "title": "Loops", "file": "loops.html" },
+      { "id": "functions", "title": "Functions", "file": "functions.html" },
+      { "id": "arrays", "title": "Arrays", "file": "arrays.html" }
+    ]
+  }
+}

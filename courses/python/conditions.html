@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Conditions – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Conditions</span>
+      </nav>
+      <h1 class="topic-title">Conditions</h1>
+      <p class="topic-desc">Make decisions with if, else, and elif. اتخاذ القرارات في البرنامج باستخدام if و else.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>if and else / إذا و وإلا</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>Conditions let your program choose what to do. Use <code>if</code> when something is true, and <code>else</code> when it is false. You can also use <code>elif</code> for "else if" to check more than two cases.</p>
+            <p>The condition is usually a comparison: for example <code>age >= 18</code> or <code>n > 5</code>. If the condition is true, the code inside the <code>if</code> block runs; otherwise the <code>else</code> block runs. Indentation (spaces at the start of the line) is important in Python—it shows which lines belong to which block.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>الشروط تجعل البرنامج يختار ماذا يفعل. استخدم <code>if</code> عندما يكون الشرط صحيحاً و<code>else</code> عندما يكون خاطئاً. يمكنك استخدام <code>elif</code> لفحص أكثر من حالة.</p>
+            <p>الشرط عادة مقارنة: مثل <code>age >= 18</code> أو <code>n > 5</code>. إن كان الشرط صحيحاً يُنفَّذ كود <code>if</code>، وإلا يُنفَّذ كود <code>else</code>. المسافات في بداية السطر (المسافة البادئة) مهمة في بايثون—تبين أي الأسطر تنتمي لأي كتلة.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: if and else</h3>
+      <div class="code-block-wrap">
+        <pre><code>age = 15
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")</code></pre>
+      </div>
+
+      <h3>Example 2: Comparing numbers</h3>
+      <div class="code-block-wrap">
+        <pre><code>n = 10
+if n > 5:
+    print("Big")
+else:
+    print("Small")</code></pre>
+      </div>
+
+      <h3>Example 3: elif for multiple cases</h3>
+      <div class="code-block-wrap">
+        <pre><code>temp = 35
+if temp > 40:
+    print("Very hot")
+elif temp > 30:
+    print("Hot")
+else:
+    print("OK")</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="conditions">
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>n = 10
+if n > 5:
+    print("Big")
+else:
+    print("Small")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Big</button></li>
+              <li><button type="button" class="quiz-option">Small</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">10 > 5 is True, so the if block runs and prints "Big".</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 3
+if x >= 5:
+    print("Yes")
+else:
+    print("No")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Yes</button></li>
+              <li><button type="button" class="quiz-option">No</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">3 >= 5 is False, so else runs: "No".</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>age = 18
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Adult</button></li>
+              <li><button type="button" class="quiz-option">Minor</button></li>
+              <li><button type="button" class="quiz-option">18</button></li>
+              <li><button type="button" class="quiz-option">True</button></li>
+            </ul>
+            <p class="quiz-explanation">18 >= 18 is True, so "Adult" is printed.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>n = 7
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Even</button></li>
+              <li><button type="button" class="quiz-option">Odd</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">7</button></li>
+            </ul>
+            <p class="quiz-explanation">7 % 2 is 1, not 0, so else: "Odd".</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>temp = 35
+if temp > 40:
+    print("A")
+elif temp > 30:
+    print("B")
+else:
+    print("C")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">A</button></li>
+              <li><button type="button" class="quiz-option">C</button></li>
+              <li><button type="button" class="quiz-option">B</button></li>
+              <li><button type="button" class="quiz-option">35</button></li>
+            </ul>
+            <p class="quiz-explanation">35 > 40 is False, 35 > 30 is True, so elif runs: "B".</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 0
+if x:
+    print("Yes")
+else:
+    print("No")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">No</button></li>
+              <li><button type="button" class="quiz-option">Yes</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">0 is falsy in Python, so else runs: "No".</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a, b = 5, 10
+if a < b:
+    print("Less")
+else:
+    print("More")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">More</button></li>
+              <li><button type="button" class="quiz-option">Less</button></li>
+              <li><button type="button" class="quiz-option">5 10</button></li>
+              <li><button type="button" class="quiz-option">True</button></li>
+            </ul>
+            <p class="quiz-explanation">5 < 10 is True, so "Less" is printed.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>n = 6
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Even</button></li>
+              <li><button type="button" class="quiz-option">Odd</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+            </ul>
+            <p class="quiz-explanation">6 % 2 is 0, so "Even".</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>score = 85
+if score >= 90:
+    print("A")
+elif score >= 80:
+    print("B")
+else:
+    print("C")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">A</button></li>
+              <li><button type="button" class="quiz-option">C</button></li>
+              <li><button type="button" class="quiz-option">B</button></li>
+              <li><button type="button" class="quiz-option">85</button></li>
+            </ul>
+            <p class="quiz-explanation">85 >= 90 False, 85 >= 80 True, so "B".</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = 10
+if x == 10:
+    print("Ten")
+else:
+    print("Other")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">Other</button></li>
+              <li><button type="button" class="quiz-option">Ten</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">True</button></li>
+            </ul>
+            <p class="quiz-explanation">x == 10 is True, so "Ten".</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="Hot" data-correct-text="Hot (temperature 35 is > 30)">
+        <h3>🌍 Practical Challenge – New Valley weather</h3>
+        <p class="challenge-desc">In the New Valley, the temperature is often high. Write a program: if temp is greater than 40 print "Very hot", elif temp is greater than 30 print "Hot", else print "OK". For temp = 35, what does the program print? Type the exact word (one word).</p>
+        <p class="challenge-hint">Hint: 35 is not greater than 40, but it is greater than 30. So which branch runs?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the word (e.g. Hot)" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="variables.html">← Variables</a>
+        <a href="loops.html">Loops →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'conditions');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

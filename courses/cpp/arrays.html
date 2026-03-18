@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Arrays – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../cpp/">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../cpp/">C++</a> / <span>Arrays</span>
+      </nav>
+      <h1 class="topic-title">Arrays</h1>
+      <p class="topic-desc">Fixed-size collections: type name[size]. المصفوفات في سي بلس بلس.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>Arrays and indexing / المصفوفات والفهرسة</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>An array holds a fixed number of values of the same type. You declare it as <code>type name[size]</code>. Index starts at 0: <code>arr[0]</code> is the first element, <code>arr[1]</code> is the second, and so on.</p>
+            <p>You can initialize an array when you declare it: <code>int arr[4] = {10, 20, 30, 40};</code>. Use a <code>for</code> loop to go through each element. Arrays are useful for storing a list of readings, scores, or any sequence of same-type data.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>المصفوفة تخزن عدداً ثابتاً من القيم من نفس النوع. الفهرس يبدأ من 0: العنصر الأول هو arr[0] والثاني arr[1].</p>
+            <p>يمكنك تهيئة المصفوفة عند التعريف: <code>int arr[4] = {10, 20, 30, 40};</code>. استخدم حلقة <code>for</code> للمرور على كل عنصر. المصفوفات مفيدة لتخزين قائمة قراءات أو درجات أو أي متتابعة من نفس النوع.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: Declare and use</h3>
+      <div class="code-block-wrap">
+        <pre><code>int arr[4] = {10, 20, 30, 40};
+cout &lt;&lt; arr[0] &lt;&lt; " " &lt;&lt; arr[2];</code></pre>
+      </div>
+
+      <h3>Example 2: Array of readings</h3>
+      <div class="code-block-wrap">
+        <pre><code>int a[3] = {5, 10, 15};
+cout &lt;&lt; a[1];</code></pre>
+      </div>
+
+      <h3>Example 3: Loop over array</h3>
+      <div class="code-block-wrap">
+        <pre><code>int vals[3] = {2, 4, 6};
+for (int i = 0; i &lt; 3; i++)
+    cout &lt;&lt; vals[i] &lt;&lt; " ";</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="arrays">
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int a[3] = {5, 10, 15}; cout &lt;&lt; a[1];</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">15</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+            </ul>
+            <p class="quiz-explanation">a[1] is the second element: 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int b[4]={2,4,6,8}; cout&lt;&lt;b[0];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">8</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">First element is b[0]=2.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int x[3]={10,20,30}; cout&lt;&lt;x[2];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">10</button></li><li><button type="button" class="quiz-option">20</button></li><li><button type="button" class="quiz-option">30</button></li><li><button type="button" class="quiz-option">2</button></li></ul><p class="quiz-explanation">Third element is index 2.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int arr[5]={1,2,3,4,5}; cout&lt;&lt;arr[0]+arr[4];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">6</button></li><li><button type="button" class="quiz-option">5</button></li><li><button type="button" class="quiz-option">14</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">1+5=6.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int a[2]={7,9}; a[0]=a[1]; cout&lt;&lt;a[0];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">7</button></li><li><button type="button" class="quiz-option">9</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">2</button></li></ul><p class="quiz-explanation">a[0] gets value of a[1]=9.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int n[3]={0}; cout&lt;&lt;n[1];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">Error</button></li></ul><p class="quiz-explanation">{0} initializes all to 0.</p></div>
+          <div class="quiz-question" data-correct="2"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int v[4]={5,10,15,20}; cout&lt;&lt;v[1]+v[2];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">15</button></li><li><button type="button" class="quiz-option">25</button></li><li><button type="button" class="quiz-option">20</button></li><li><button type="button" class="quiz-option">30</button></li></ul><p class="quiz-explanation">10+15=25.</p></div>
+          <div class="quiz-question" data-correct="1"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int c[3]={1,2,3}; cout&lt;&lt;c[2]-c[0];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">2</button></li><li><button type="button" class="quiz-option">3</button></li><li><button type="button" class="quiz-option">-2</button></li></ul><p class="quiz-explanation">3-1=2.</p></div>
+          <div class="quiz-question" data-correct="0"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int d[1]={42}; cout&lt;&lt;d[0];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">42</button></li><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">0</button></li><li><button type="button" class="quiz-option">d</button></li></ul><p class="quiz-explanation">Single element 42.</p></div>
+          <div class="quiz-question" data-correct="3"><p class="quiz-question-title">What is the output? / ما المخرج؟</p><div class="code-block-wrap quiz-code"><pre><code>int t[4]={3,6,9,12}; cout&lt;&lt;t[3]/t[0];</code></pre></div><ul class="quiz-options"><li><button type="button" class="quiz-option">4</button></li><li><button type="button" class="quiz-option">9</button></li><li><button type="button" class="quiz-option">1</button></li><li><button type="button" class="quiz-option">0</button></li></ul><p class="quiz-explanation">12/3=4 (integer).</p></div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="20" data-correct-text="20 (second value, index 1)">
+        <h3>🌍 Practical Challenge – Daily watt readings</h3>
+        <p class="challenge-desc">Solar readings for 3 days are stored: <code>int readings[3] = {15, 20, 18};</code> What does <code>cout &lt;&lt; readings[1];</code> print? Type that number.</p>
+        <p class="challenge-hint">Hint: Index 1 is the second value in the array.</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="functions.html">← Functions</a>
+        <a href="problem-solving.html">Problem Solving →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'arrays');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

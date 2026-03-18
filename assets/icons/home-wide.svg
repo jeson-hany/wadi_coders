@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="hw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="hw-hero" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#hw-bg)"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="72" fill="#020617" opacity="0.9"/>
+  <text x="80" y="44" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="26" font-weight="700">
+    < Wadi Coders
+  </text>
+  <rect x="1040" y="22" width="140" height="32" rx="8" fill="url(#hw-hero)"/>
+  <text x="1060" y="44" fill="#f9fafb" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">
+    Install App
+  </text>
+  <!-- Hero -->
+  <text x="120" y="190" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="54" font-weight="800">
+    Learn to Code
+  </text>
+  <text x="120" y="235" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="600">
+    Offline &amp; Online
+  </text>
+  <rect x="120" y="260" width="520" height="80" rx="18" fill="#020617" opacity="0.9" stroke="#1e293b" stroke-width="1"/>
+  <text x="140" y="308" fill="#cbd5f5" font-family="Segoe UI, system-ui, sans-serif" font-size="18">
+    A smart platform for students 918. Python, C++, and Web.
+  </text>
+  <!-- Courses cards -->
+  <g transform="translate(120,360)">
+    <rect width="280" height="200" rx="18" fill="#0b1120" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text x="20" y="52" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
+      = Python
+    </text>
+    <rect x="20" y="140" width="120" height="36" rx="10" fill="url(#hw-hero)"/>
+    <text x="36" y="164" fill="#f9fafb" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">
+      Start
+    </text>
+  </g>
+  <g transform="translate(440,360)">
+    <rect width="280" height="200" rx="18" fill="#020617" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text x="20" y="52" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
+      =» C++
+    </text>
+  </g>
+  <g transform="translate(760,360)">
+    <rect width="280" height="200" rx="18" fill="#020617" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text x="20" y="52" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600">
+      < Web
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Variables – C++ – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../cpp/">C++</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../cpp/">C++</a> / <span>Variables</span>
+      </nav>
+      <h1 class="topic-title">Variables & Data Types</h1>
+      <p class="topic-desc">int, double, char, and declaring variables in C++. المتغيرات وأنواع البيانات في سي بلس بلس.</p>
+      <div class="topic-progress-bar-wrap" data-course="cpp" data-total="7">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>Declaring variables / تعريف المتغيرات</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>In C++ you must give the type of each variable: <code>int</code> for whole numbers, <code>double</code> for decimals, <code>char</code> for a single character. You declare with the type, then the name, then optionally assign a value.</p>
+            <p>Unlike Python, C++ needs to know the type at compile time. You can declare several variables of the same type in one line: <code>int a = 5, b = 3;</code>. Use <code>cout</code> with <code>&lt;&lt;</code> to print values to the screen.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>في C++ نحدد نوع كل متغير: <code>int</code> للأعداد الصحيحة و<code>double</code> للأعداد العشرية و<code>char</code> لحرف واحد. نكتب النوع ثم الاسم ثم القيمة إن شئنا.</p>
+            <p>بعكس بايثون، C++ يحتاج معرفة النوع عند الترجمة. يمكنك تعريف أكثر من متغير من نفس النوع في سطر واحد: <code>int a = 5, b = 3;</code>. استخدم <code>cout</code> مع <code>&lt;&lt;</code> لطباعة القيم على الشاشة.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: int and double</h3>
+      <div class="code-block-wrap">
+        <pre><code>#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int age = 14;
+    double price = 19.99;
+    cout &lt;&lt; age &lt;&lt; " " &lt;&lt; price;
+    return 0;
+}</code></pre>
+      </div>
+
+      <h3>Example 2: Adding two integers</h3>
+      <div class="code-block-wrap">
+        <pre><code>int a = 5, b = 3;
+cout &lt;&lt; a + b;</code></pre>
+      </div>
+
+      <h3>Example 3: Multiplication</h3>
+      <div class="code-block-wrap">
+        <pre><code>int watts = 100, hours = 5;
+cout &lt;&lt; watts * hours;</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="cpp" data-topic="variables">
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int a = 5, b = 3;
+cout &lt;&lt; a + b;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">53</button></li>
+              <li><button type="button" class="quiz-option">8</button></li>
+              <li><button type="button" class="quiz-option">5 3</button></li>
+              <li><button type="button" class="quiz-option">a + b</button></li>
+            </ul>
+            <p class="quiz-explanation">a + b is 5 + 3 = 8. cout prints 8.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int x = 10, y = 2;
+cout &lt;&lt; x * y;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">102</button></li>
+              <li><button type="button" class="quiz-option">20</button></li>
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+            </ul>
+            <p class="quiz-explanation">10 * 2 = 20.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int a = 7, b = 3;
+cout &lt;&lt; a - b;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">73</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">21</button></li>
+            </ul>
+            <p class="quiz-explanation">7 - 3 = 4.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int n = 9;
+cout &lt;&lt; n % 2;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+            </ul>
+            <p class="quiz-explanation">9 % 2 is remainder 1.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int w = 100, h = 5;
+cout &lt;&lt; w * h;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">1005</button></li>
+              <li><button type="button" class="quiz-option">500</button></li>
+              <li><button type="button" class="quiz-option">105</button></li>
+              <li><button type="button" class="quiz-option">95</button></li>
+            </ul>
+            <p class="quiz-explanation">100 * 5 = 500.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int a = 15, b = 4;
+cout &lt;&lt; a / b;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">3.75</button></li>
+              <li><button type="button" class="quiz-option">11</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">19</button></li>
+            </ul>
+            <p class="quiz-explanation">Integer division 15/4 = 3.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int x = 6, y = 6;
+cout &lt;&lt; x + y;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">66</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">36</button></li>
+            </ul>
+            <p class="quiz-explanation">6 + 6 = 12.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int a = 8, b = 2;
+cout &lt;&lt; a / b;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4.0</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+            </ul>
+            <p class="quiz-explanation">8 / 2 = 4.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int p = 3, q = 7;
+cout &lt;&lt; q - p;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">-4</button></li>
+              <li><button type="button" class="quiz-option">37</button></li>
+              <li><button type="button" class="quiz-option">21</button></li>
+            </ul>
+            <p class="quiz-explanation">7 - 3 = 4.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>int m = 5, n = 3;
+cout &lt;&lt; m * n + 1;</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">53</button></li>
+              <li><button type="button" class="quiz-option">18</button></li>
+              <li><button type="button" class="quiz-option">16</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+            </ul>
+            <p class="quiz-explanation">5*3+1 = 15+1 = 16.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="500" data-correct-text="500 (100 * 5)">
+        <h3>🌍 Practical Challenge – Solar panel energy</h3>
+        <p class="challenge-desc">One solar panel produces 100 watts per hour. If it runs 5 hours, the energy is 100 * 5. In C++ you could write: <code>int watts = 100, hours = 5; cout &lt;&lt; watts * hours;</code> What number is printed? Type it.</p>
+        <p class="challenge-hint">Hint: 100 * 5 = ?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="../cpp/">← C++ index</a>
+        <a href="input-output.html">Input / Output →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('cpp', 'variables');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

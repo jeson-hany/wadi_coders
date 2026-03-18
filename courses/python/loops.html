@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Loops – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Loops</span>
+      </nav>
+      <h1 class="topic-title">Loops</h1>
+      <p class="topic-desc">Repeat actions with for and while loops. تكرار الأوامر باستخدام for و while.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>for and while loops / حلقات for و while</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A loop repeats code many times. <code>for</code> is used when you know how many times (e.g. over a list or range). <code>while</code> repeats as long as a condition is true. Loops help you do the same task without writing the same line again and again.</p>
+            <p>With <code>for i in range(3)</code> the variable <code>i</code> takes the values 0, 1, 2. You can also loop over a list: <code>for x in [1, 2, 3]</code>. In a <code>while</code> loop, make sure the condition eventually becomes false, or the loop will run forever.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>الحلقة تكرر الكود عدة مرات. نستخدم <code>for</code> عندما نعرف عدد المرات، و<code>while</code> عندما نكرر ما دام الشرط صحيحاً. الحلقات توفر عليك تكرار نفس السطر.</p>
+            <p>في <code>for i in range(3)</code> يأخذ المتغير <code>i</code> القيم 0، 1، 2. يمكنك أيضاً المرور على قائمة: <code>for x in [1, 2, 3]</code>. في حلقة <code>while</code> تأكد أن الشرط يصبح خاطئاً في النهاية وإلا ستستمر الحلقة دون توقف.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: for with range</h3>
+      <div class="code-block-wrap">
+        <pre><code>for i in range(3):
+    print("Hello", i)</code></pre>
+      </div>
+
+      <h3>Example 2: Sum numbers in a loop</h3>
+      <div class="code-block-wrap">
+        <pre><code>total = 0
+for x in [1, 2, 3]:
+    total = total + x
+print(total)</code></pre>
+      </div>
+
+      <h3>Example 3: while loop</h3>
+      <div class="code-block-wrap">
+        <pre><code>count = 0
+while count < 3:
+    print(count)
+    count = count + 1</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="loops">
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>total = 0
+for x in [1, 2, 3]:
+    total = total + x
+print(total)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">123</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">1 2 3</button></li>
+            </ul>
+            <p class="quiz-explanation">The loop adds 1, then 2, then 3 to total: 0+1+2+3 = 6.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>for i in range(3):
+    print(i)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">0 then 1 then 2</button></li>
+              <li><button type="button" class="quiz-option">1 then 2 then 3</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">0 1 2</button></li>
+            </ul>
+            <p class="quiz-explanation">range(3) gives 0, 1, 2. Each printed on a new line.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>s = 0
+for i in [2, 4, 6]:
+    s += i
+print(s)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">246</button></li>
+              <li><button type="button" class="quiz-option">12</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">s = 0+2+4+6 = 12.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>count = 0
+while count < 2:
+    count += 1
+print(count)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+            </ul>
+            <p class="quiz-explanation">Loop runs while count<2; count becomes 1, then 2, then print 2.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>for x in [1, 1, 1]:
+    print(x, end="")</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">111</button></li>
+              <li><button type="button" class="quiz-option">1 1 1</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">end="" prints no newline; three 1s give 111.</p>
+          </div>
+          <div class="quiz-question" data-correct="3">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>n = 0
+for k in range(5):
+    n += 1
+print(n)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">5 0</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+            </ul>
+            <p class="quiz-explanation">Loop runs 5 times (k=0..4), n becomes 5.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>total = 1
+for v in [2, 3]:
+    total *= v
+print(total)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">6</button></li>
+              <li><button type="button" class="quiz-option">23</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+            </ul>
+            <p class="quiz-explanation">total = 1*2*3 = 6.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>i = 0
+while i < 1:
+    print("X")
+    i += 1</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">X</button></li>
+              <li><button type="button" class="quiz-option">XX</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">(nothing)</button></li>
+            </ul>
+            <p class="quiz-explanation">Loop runs once (i=0), prints X, then i=1 and exit.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>vals = [10, 20]
+s = 0
+for x in vals:
+    s += x
+print(s)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">1020</button></li>
+              <li><button type="button" class="quiz-option">30 0</button></li>
+              <li><button type="button" class="quiz-option">30</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+            </ul>
+            <p class="quiz-explanation">10+20 = 30.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>for c in "ab":
+    print(c)</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">ab</button></li>
+              <li><button type="button" class="quiz-option">a then b</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">Loop over string prints each character on a new line: a then b.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="6" data-correct-text="6 (1+2+3)">
+        <h3>🌍 Practical Challenge – Adding daily solar hours</h3>
+        <p class="challenge-desc">Imagine you have a list of sunlight hours per day for 3 days: [2, 5, 4]. Write a loop that adds these numbers and prints the total. What number does your program print? Type that number.</p>
+        <p class="challenge-hint">Hint: Start total at 0, then loop over the list and add each value to total. 2 + 5 + 4 = ?</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the total (e.g. 11)" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="conditions.html">← Conditions</a>
+        <a href="functions.html">Functions →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'loops');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>

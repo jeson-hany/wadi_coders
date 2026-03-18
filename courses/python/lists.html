@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b82f6" />
+  <title>Lists & Dictionaries – Python – Wadi Coders</title>
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/icon-192.svg" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" aria-hidden="true">You are offline.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">🌟 Wadi Coders</a>
+      <nav class="nav-main"><a href="../../index.html">Home</a> <a href="../python/">Python</a></nav>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:2rem; padding-bottom:3rem;">
+    <div class="topic-header">
+      <nav class="breadcrumb">
+        <a href="../../index.html">Home</a> / <a href="../python/">Python</a> / <span>Lists & Dictionaries</span>
+      </nav>
+      <h1 class="topic-title">Lists & Dictionaries</h1>
+      <p class="topic-desc">Store collections: lists [ ] and dictionaries { }. تخزين مجموعات من البيانات.</p>
+      <div class="topic-progress-bar-wrap" data-course="python" data-total="6">
+        <span class="label">Progress</span>
+        <div class="bar"><div class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="topic-content">
+      <section class="bilingual-section">
+        <h2>Lists and indexing / القوائم والفهرسة</h2>
+        <div class="bilingual-grid">
+          <div class="bilingual-block">
+            <h4>English</h4>
+            <p>A list holds items in order. The first item has index 0, the second has index 1, and so on. You can get an item with <code>list[index]</code>. A dictionary stores key–value pairs, like a real dictionary: you look up a word (key) to get its meaning (value).</p>
+            <p>Use <code>len(list)</code> to get the number of items. You can loop over a list with <code>for item in my_list</code>. Dictionaries use curly braces and colons: <code>{"name": "Ali", "age": 14}</code>. Access a value with <code>dict["key"]</code>.</p>
+          </div>
+          <div class="bilingual-block" dir="rtl" lang="ar">
+            <h4>العربية</h4>
+            <p>القائمة تحفظ عناصر مرتبة. العنصر الأول له الفهرس 0 والثاني 1 وهكذا. نستخدم <code>list[index]</code> للوصول. القاموس يخزن أزواج مفتاح–قيمة.</p>
+            <p>استخدم <code>len(list)</code> لمعرفة عدد العناصر. يمكنك المرور على القائمة بـ <code>for item in my_list</code>. القواميس تستخدم أقواساً معقوفة ونقطتين: <code>{"name": "Ali", "age": 14}</code>. الوصول للقيمة بـ <code>dict["key"]</code>.</p>
+          </div>
+        </div>
+      </section>
+
+      <h3>Example 1: List basics</h3>
+      <div class="code-block-wrap">
+        <pre><code>fruits = ["apple", "banana", "orange"]
+print(fruits[0])
+print(len(fruits))</code></pre>
+      </div>
+
+      <h3>Example 2: List of numbers</h3>
+      <div class="code-block-wrap">
+        <pre><code>readings = [100, 105, 98]
+print(readings[1])
+print(readings[-1])</code></pre>
+      </div>
+
+      <h3>Example 3: Dictionary</h3>
+      <div class="code-block-wrap">
+        <pre><code>panel = {"watts": 100, "hours": 5}
+print(panel["watts"])
+print(panel["hours"])</code></pre>
+      </div>
+
+      <h2>Quiz / الاختبار</h2>
+      <div class="show-quiz-wrap">
+        <button type="button" class="btn-show-quiz" aria-expanded="false">🎯 Show Quiz / عرض الاختبار</button>
+      </div>
+      <div class="quiz-reveal">
+        <section class="quiz-section quiz-container" data-course="python" data-topic="lists">
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>nums = [10, 20, 30]
+print(nums[1])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">20</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">30</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+            </ul>
+            <p class="quiz-explanation">Index 1 is the second element: 20.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>a = [5, 10, 15]
+print(a[0])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">15</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">Index 0 is the first element: 5.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>x = [1, 2, 3, 4]
+print(len(x))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">4 0</button></li>
+              <li><button type="button" class="quiz-option">1234</button></li>
+              <li><button type="button" class="quiz-option">4</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+            </ul>
+            <p class="quiz-explanation">len(x) returns the number of items: 4.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>d = {"a": 1, "b": 2}
+print(d["a"])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">a</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">Error</button></li>
+            </ul>
+            <p class="quiz-explanation">d["a"] is the value for key "a": 1.</p>
+          </div>
+          <div class="quiz-question" data-correct="3">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>lst = [8, 9, 10]
+print(lst[-1])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">8</button></li>
+              <li><button type="button" class="quiz-option">9</button></li>
+              <li><button type="button" class="quiz-option">-1</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+            </ul>
+            <p class="quiz-explanation">Index -1 is the last element: 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>t = [100, 200]
+print(t[1])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">100</button></li>
+              <li><button type="button" class="quiz-option">200</button></li>
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+            </ul>
+            <p class="quiz-explanation">t[1] is the second item: 200.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>w = [11, 22, 33]
+print(w[0] + w[1])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">33</button></li>
+              <li><button type="button" class="quiz-option">1122</button></li>
+              <li><button type="button" class="quiz-option">0 1</button></li>
+              <li><button type="button" class="quiz-option">11 22</button></li>
+            </ul>
+            <p class="quiz-explanation">11 + 22 = 33.</p>
+          </div>
+          <div class="quiz-question" data-correct="2">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>info = {"x": 5, "y": 10}
+print(info["y"])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">y</button></li>
+              <li><button type="button" class="quiz-option">5</button></li>
+              <li><button type="button" class="quiz-option">10</button></li>
+              <li><button type="button" class="quiz-option">x</button></li>
+            </ul>
+            <p class="quiz-explanation">info["y"] is 10.</p>
+          </div>
+          <div class="quiz-question" data-correct="1">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>r = [7, 8, 9]
+print(len(r))</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">9</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+              <li><button type="button" class="quiz-option">789</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+            </ul>
+            <p class="quiz-explanation">The list has 3 elements.</p>
+          </div>
+          <div class="quiz-question" data-correct="0">
+            <p class="quiz-question-title">What is the output of this code? / ما مخرجات هذا الكود؟</p>
+            <div class="code-block-wrap quiz-code"><pre><code>vals = [0, 1, 2]
+print(vals[2])</code></pre></div>
+            <ul class="quiz-options">
+              <li><button type="button" class="quiz-option">2</button></li>
+              <li><button type="button" class="quiz-option">0</button></li>
+              <li><button type="button" class="quiz-option">1</button></li>
+              <li><button type="button" class="quiz-option">3</button></li>
+            </ul>
+            <p class="quiz-explanation">Index 2 is the third element: 2.</p>
+          </div>
+          <p class="quiz-score">Score: 0 / 10</p>
+        </section>
+      </div>
+
+      <section class="challenge-section" data-answer="105" data-correct-text="105 (second reading, index 1)">
+        <h3>🌍 Practical Challenge – Daily energy readings</h3>
+        <p class="challenge-desc">A farmer in the New Valley records solar panel output (watts) for 3 days in a list: <code>readings = [100, 105, 98]</code>. What does <code>print(readings[1])</code> output? Type the number.</p>
+        <p class="challenge-hint">Hint: Index 1 is the second item in the list.</p>
+        <div class="challenge-input-wrap">
+          <input type="text" placeholder="Type the number" aria-label="Your answer" />
+        </div>
+        <div class="challenge-submit-wrap">
+          <button type="button" class="btn-challenge-submit">Submit</button>
+        </div>
+        <div class="challenge-result">
+          <span class="correct-answer" style="display:none;"></span>
+        </div>
+      </section>
+
+      <nav class="topic-nav">
+        <a href="functions.html">← Functions</a>
+        <a href="projects.html">Mini Projects →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p class="footer-text">🌟 Wadi Coders</p></div></footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+  <script src="../../js/progress.js"></script>
+  <script src="../../js/codeblock.js"></script>
+  <script src="../../js/quiz.js"></script>
+  <script src="../../js/challenge.js"></script>
+  <script src="../../js/app.js"></script>
+  <script>
+    if (window.WadiProgress) WadiProgress.markLessonComplete('python', 'lists');
+    if (window.WadiProgress) WadiProgress.initProgressBars();
+  </script>
+</body>
+</html>
