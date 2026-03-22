@@ -110,7 +110,7 @@
     window.addEventListener('beforeinstallprompt', function (e) {
       e.preventDefault();
       installPrompt = e;
-      // Don't show Install until offline content is ready.
+    
       maybeShowInstall();
     });
     installBtn.addEventListener('click', function () {
@@ -136,7 +136,7 @@
   }
 
   if ('serviceWorker' in navigator) {
-    // Register SW in a way that works on root hosting and subfolder hosting (e.g. GitHub Pages).
+    
     (function registerSW() {
       var candidates = ['/sw.js', 'sw.js', '../sw.js', '../../sw.js'];
       var i = 0;
@@ -147,7 +147,7 @@
         navigator.serviceWorker.register(url).then(function (reg) {
           try { reg.update(); } catch (e) {}
 
-          // Ask the SW to warm up all offline content, then enable install.
+        
           navigator.serviceWorker.addEventListener('message', function (ev) {
             if (ev && ev.data && ev.data.type === 'OFFLINE_READY') {
               offlineReady = true;
@@ -162,7 +162,7 @@
             } catch (e) {}
           });
 
-          // Fallback: don't block install forever if message is missed.
+
           setTimeout(function () {
             if (!offlineReady) {
               offlineReady = true;

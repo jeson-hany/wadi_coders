@@ -61,7 +61,7 @@ self.addEventListener('message', event => {
         })
       );
 
-      // Notify all clients that offline is ready.
+
       const clients = await self.clients.matchAll({ includeUncontrolled: true, type: 'window' });
       clients.forEach(function (c) {
         try { c.postMessage({ type: 'OFFLINE_READY' }); } catch (e) {}
@@ -90,14 +90,14 @@ self.addEventListener('fetch', event => {
   event.respondWith((async function () {
     const cache = await caches.open(CACHE_NAME);
 
-    // Pages: try network first, then cache.
+    
     if (event.request.mode === 'navigate') {
       try {
         const fresh = await fetch(event.request);
         if (fresh && fresh.ok) cache.put(event.request, fresh.clone());
         return fresh;
       } catch (e) {
-        // Support trailing slash navigations: /courses/python/ => /courses/python/index.html
+        
         if (reqUrl.pathname.endsWith('/')) {
           const mapped = await cache.match(reqUrl.pathname + 'index.html');
           if (mapped) return mapped;
@@ -110,7 +110,6 @@ self.addEventListener('fetch', event => {
       }
     }
 
-    // Assets: cache first; if missing, fetch and store.
     const cached = await cache.match(event.request);
     if (cached) return cached;
 
